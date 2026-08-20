@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raj</title>
+    <style>
+        /* Pura background black aur content center karne ke liye */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000000; /* Pure Black Background */
+            color: #ffffff; /* White Text */
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        /* Box jisme photo aur naam hoga */
+        .profile-container {
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out; /* Ek halka sa fade-in effect */
+        }
+
+        /* Profile picture ki styling */
+        .profile-pic {
+            width: 150px; 
+            height: 150px;
+            border-radius: 50%; /* Photo ko gol (circular) banayega */
+            object-fit: cover;
+            margin-bottom: 20px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.1); /* Halka sa glow */
+        }
+
+        /* 'Raj' text ki styling */
+        .name {
+            font-size: 3rem; /* Bada aur bold text */
+            font-weight: 700;
+            margin: 0;
+            letter-spacing: 2px; /* Letters ke beech me thoda space */
+        }
+
+        /* Smooth animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <!-- Yahan apni photo ka naam daalna -->
+        <img src="https://ibb.co/KcqHqCC5" alt="Raj" class="profile-pic">
+        
+        <p class="name">Raj</p>
+    </div>
+
+</body>
+</html>
